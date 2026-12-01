@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Agentic RAG Pipeline
 
 An Agentic Retrieval-Augmented Generation (RAG) pipeline built using Python, LangGraph, LangChain, Google Gemini, and FAISS. The system uses conditional routing to determine whether a query requires knowledge-base retrieval or can be answered directly by an LLM.
@@ -34,3 +35,4 @@ An Agentic Retrieval-Augmented Generation (RAG) pipeline built using Python, Lan
 
 **Jami Narendra**
 
+=======
