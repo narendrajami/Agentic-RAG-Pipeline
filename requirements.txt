@@ -1,0 +1,8 @@
+ langchain
+ langchain-core
+ langchain-text-splitters
+ langchain-google-genai
+ langgraph
+ faiss-cpu
+ python-dotenv
+ ipykernel
